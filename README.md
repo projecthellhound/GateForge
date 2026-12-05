@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/Banner.png" alt="GateForge Banner" width="100%"/>
+  <img src="Assets/Banner.png" alt="GateForge Banner" width="100%"/>
 </p>
 
 <p align="center">
@@ -225,6 +225,15 @@ GateForge must only be used against systems you are **explicitly authorized to t
 
 ---
 
+## Author
+
 <p align="center">
-  Built by <b>Project Hellhound</b> &nbsp;·&nbsp; Part of the <a href="https://github.com/project-hellhound-org">Project Hellhound</a> toolkit
+  <a href="https://Abinav3ac.github.io">
+  <img src="https://img.shields.io/badge/Author-ALPH4_X3-c0392b?style=for-the-badge" alt="ALPH4_X3">
+</p>
+
+<p align="center">
+  Developed by <b>Project Hellhound</b>
+  <br>
+  Part of the <a href="https://github.com/projecthellhound">Project Hellhound</a> ecosystem.
 </p>
